@@ -108,10 +108,10 @@ Binary Search works by repeatedly dividing a sorted array in half to find a targ
 
 ## D. Screenshots
 
-![1](Docs/Screenshots/Output1.png)
+![1](../Docs/Screenshots/Output1.png)
 
 
-![2](Docs/Screenshots/Output2.png)
+![2](../Docs/Screenshots/Output2.png)
 
 ---
 
